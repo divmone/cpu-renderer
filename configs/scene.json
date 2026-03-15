@@ -1,0 +1,25 @@
+{
+  "objects": [
+    {
+      "name": "box",
+      "model": "../../assets_/box_example/box.obj",
+      "diffuse": "../../assets_/box_example/textures/box_example_None_BaseColor.png",
+      "normal": "../../assets_/box_example/textures/box_example_None_Normal.png",
+      "position": [10.0, 3.0, 0.0]
+    },
+    {
+      "name": "box1",
+      "model": "../../assets_/box_example/box.obj",
+      "diffuse": "../../assets_/box_example/textures/box_example_None_BaseColor.png",
+      "normal": "../../assets_/box_example/textures/box_example_None_Normal.png",
+      "position": [5.0, 3.0, 0.0]
+    },
+    {
+      "name": "box2",
+      "model": "../../assets_/porsche.obj",
+      "diffuse": "../../assets_/gtr.bmp",
+      "normal": "../../assets_/box_example/textures/box_example_None_Normal.png",
+      "position": [0.0, 3.0, 0.0]
+    }
+  ]
+}
